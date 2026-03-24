@@ -1,13 +1,5 @@
 [
     {
-        "Name": "PC01",
-        "IP": "192.168.1.10",
-        "MAC": "00:1A:2B:3C:4D:01",
-        "RAM": "8GB",
-        "SSD_Size": "512GB",
-        "Free_Space": "220GB"
-    },
-    {
         "Name": "PC02",
         "IP": "192.168.1.11",
         "MAC": "00:1A:2B:3C:4D:02",
@@ -79,12 +71,12 @@
         "SSD_Size": "512GB",
         "Free_Space": "180GB"
     },
-     {
-        "Name": "PC11",
-        "IP": "192.168.1.20",
-        "MAC": "00:1A:2B:3C:4D:11",
+    {
+        "Name": "PC12",
+        "IP": "192.168.1.21",
+        "MAC": "00:1A:2B:3C:4D:03",
         "RAM": "8GB",
         "SSD_Size": "512GB",
-        "Free_Space": "185GB"
+        "Free_Space": "220GB"
     }
 ]
